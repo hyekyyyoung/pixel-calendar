@@ -1,0 +1,1 @@
+window.PIXEL_CLIENT_ID = 'YOUR_CLIENT_ID.apps.googleusercontent.com';
